@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende sobre ciberseguridad en la era digital - CyberShield">
+    <title>CyberShield - Ciberseguridad en la Era Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="header-border"></div>
+        <nav class="container">
+            <div class="nav-wrapper">
+                <!-- Logo -->
+                <a href="#inicio" class="logo">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">CyberShield</span>
+                        <span class="logo-subtitle">Seguridad Digital</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-menu desktop-menu">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#amenazas" class="nav-link">Amenazas</a>
+                    <a href="#tips" class="nav-link">Tips</a>
+                    <a href="#video" class="nav-link">Video</a>
+                    <a href="#quiz" class="nav-link">Quiz</a>
+                    <a href="#blog" class="nav-link">Blog</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="menu-icon">☰</span>
+                    <span class="close-icon">✕</span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#amenazas" class="nav-link">Amenazas</a>
+                <a href="#tips" class="nav-link">Tips</a>
+                <a href="#video" class="nav-link">Video</a>
+                <a href="#quiz" class="nav-link">Quiz</a>
+                <a href="#blog" class="nav-link">Blog</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1760199789455-49098afd02f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="Ciberseguridad">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="animated-bg">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                </div>
+                <h1>Ciberseguridad en la Era Digital</h1>
+                <p class="hero-subtitle">Protege tu información en un mundo cada vez más conectado. Aprende sobre las amenazas actuales y cómo defenderte.</p>
+                <div class="hero-buttons">
+                    <a href="#amenazas" class="btn btn-primary">Explorar Amenazas</a>
+                    <a href="#quiz" class="btn btn-secondary">Tomar Quiz</a>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        <div class="stat-value">4.1M</div>
+                        <div class="stat-label">Ataques diarios</div>
+                    </div>
+                    <div class="stat-card">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                        <div class="stat-value">68%</div>
+                        <div class="stat-label">Empresas afectadas</div>
+                    </div>
+                    <div class="stat-card">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <div class="stat-value">$4.45M</div>
+                        <div class="stat-label">Costo promedio</div>
+                    </div>
+                </div>
+            </div>
+            <a href="#amenazas" class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Threats Section -->
+        <section id="amenazas" class="section threats-section">
+            <div class="section-pattern"></div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Amenazas Digitales</span>
+                    <h2>Principales Amenazas Cibernéticas</h2>
+                    <p>Conoce los peligros más comunes en el mundo digital y cómo pueden afectar tu seguridad</p>
+                </div>
+                <div class="threats-grid" id="threatsGrid">
+                    <!-- Generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Tips Section -->
+        <section id="tips" class="section tips-section">
+            <div class="bg-orb bg-orb-1"></div>
+            <div class="bg-orb bg-orb-2"></div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Protección Esencial</span>
+                    <h2>Mejores Prácticas de Seguridad</h2>
+                    <p>Implementa estos consejos esenciales para proteger tu información personal y profesional</p>
+                </div>
+                <div class="tips-grid" id="tipsGrid">
+                    <!-- Generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section id="video" class="section video-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Educación Digital</span>
+                    <h2>Aprende Más Sobre Ciberseguridad</h2>
+                    <p>Explora este video educativo sobre las últimas tendencias y amenazas en seguridad digital</p>
+                </div>
+                <div class="video-container">
+                    <div class="video-wrapper">
+    <iframe 
+        src="https://www.youtube.com/embed/3G8yJaudGC0"
+    title="Qué es la ciberseguridad - INCIBE"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+    </iframe>
+</div>
+                        <button class="video-info-btn" id="videoInfoBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="16" x2="12" y2="12"></line>
+                                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                        </button>
+                        <div class="video-info" id="videoInfo">
+                            <p><strong>¿Qué es la Ciberseguridad?</strong></p>
+                            <p>Aprende los fundamentos esenciales para proteger tu información en el mundo digital.</p>
+                        </div>
+                    </div>
+                    <div class="video-features">
+                        <a href="https://www.incibe.es/ciudadania/formacion" target="_blank" class="feature-card">
+                            <div class="feature-label">Fundamentos</div>
+                            <div class="feature-value">Aprende lo básico</div>
+                        </a>
+                        <a href="https://www.incibe.es/ciudadania/avisos" target="_blank" class="feature-card">
+                            <div class="feature-label">Amenazas</div>
+                            <div class="feature-value">Identifica riesgos</div>
+                        </a>
+                        <a href="https://www.incibe.es/ciudadania/herramientas" target="_blank" class="feature-card">
+                            <div class="feature-label">Protección</div>
+                            <div class="feature-value">Defiéndete</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audio Player Section -->
+        <section class="section audio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Podcast Digital</span>
+                    <h2>Podcast: Seguridad Digital</h2>
+                    <p>Escucha consejos de expertos sobre cómo protegerte en línea</p>
+                </div>
+                <div class="audio-player" id="audioPlayer">
+                    <audio id="audioElement" src="identidad-digital5.mp3"></audio>
+                    <div class="audio-info">
+                        <div class="audio-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="2"></circle>
+                                <path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Episodio 1: Fundamentos de Seguridad</h3>
+                            <p>Tips esenciales para proteger tu identidad digital</p>
+                        </div>
+                    </div>
+                    <div class="audio-progress">
+                        <input type="range" id="audioSeek" min="0" max="100" value="0" class="audio-seek">
+                        <div class="audio-time">
+                            <span id="currentTime">0:00</span>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+                    <div class="audio-controls">
+                        <button id="muteBtn" class="control-btn">
+                            <svg class="volume-on" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            </svg>
+                            <svg class="volume-off" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <line x1="23" y1="9" x2="17" y2="15"></line>
+                                <line x1="17" y1="9" x2="23" y2="15"></line>
+                            </svg>
+                        </button>
+                        <button id="playBtn" class="play-btn">
+                            <svg class="play-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            <svg class="pause-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="6" y="4" width="4" height="16"></rect>
+                                <rect x="14" y="4" width="4" height="16"></rect>
+                            </svg>
+                        </button>
+                        <div style="width: 24px;"></div>
+                    </div>
+                    <div class="waveform" id="waveform">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                    <div class="audio-footer">
+                        <a href="https://www.incibe.es/ciudadania/podcast" target="_blank">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                            Más episodios de seguridad
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section quiz-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Evaluación</span>
+                    <h2>Pon a Prueba tus Conocimientos</h2>
+                    <p>Responde estas preguntas sobre ciberseguridad y descubre cuánto sabes</p>
+                </div>
+                <div id="quizContainer" class="quiz-container">
+                    <!-- Generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section blog-section">
+            <div class="section-dots"></div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Blog de Seguridad</span>
+                    <h2>Últimas Noticias y Artículos</h2>
+                    <p>Mantente actualizado con las últimas novedades en ciberseguridad y tecnología</p>
+                </div>
+                <div class="blog-grid" id="blogGrid">
+                    <!-- Generated by JavaScript -->
+                </div>
+                <div class="blog-cta">
+                    <a href="https://www.incibe.es/ciudadania/blog" target="_blank" class="btn btn-gradient">
+                        Ver Todos los Artículos
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-border-top"></div>
+        <div class="footer-pattern"></div>
+       
+        <!-- Newsletter -->
+        <div class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-box">
+                    <div class="newsletter-content">
+                        <h3>Mantente Informado</h3>
+                        <p>Suscríbete a nuestro newsletter y recibe las últimas actualizaciones sobre amenazas y consejos de seguridad.</p>
+                    </div>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="tu@email.com" required>
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Suscribir
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Brand -->
+                    <div class="footer-col">
+                        <div class="footer-brand">
+                            <div class="footer-logo">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="brand-name">CyberShield</div>
+                                <div class="brand-tagline">Seguridad Digital</div>
+                            </div>
+                        </div>
+                        <p>Protegiendo tu mundo digital con información, educación y las mejores prácticas en ciberseguridad.</p>
+                        <div class="social-links">
+                            <a href="https://twitter.com/INCIBE" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://www.linkedin.com/company/incibe/" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                            <a href="https://github.com" target="_blank">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#amenazas">Amenazas</a></li>
+                            <li><a href="#tips">Tips de Seguridad</a></li>
+                            <li><a href="#video">Video Educativo</a></li>
+                            <li><a href="#quiz">Quiz Interactivo</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resources -->
+                    <div class="footer-col">
+                        <h4>Recursos</h4>
+                        <ul>
+                            <li><a href="https://www.incibe.es/ciudadania" target="_blank">Centro de Ayuda</a></li>
+                            <li><a href="https://www.incibe.es/ciudadania/formacion" target="_blank">Formación</a></li>
+                            <li><a href="https://www.incibe.es/ciudadania/herramientas" target="_blank">Herramientas</a></li>
+                            <li><a href="https://www.incibe.es/ciudadania/avisos" target="_blank">Avisos de Seguridad</a></li>
+                            <li><a href="https://www.incibe.es/linea-de-ayuda-en-ciberseguridad" target="_blank">Línea de Ayuda</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-col">
+                        <h4>Contacto</h4>
+                        <ul class="contact-list">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <div>
+                                    <strong>Email</strong>
+                                    <a href="mailto:info@cybershield.com">info@cybershield.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <div>
+                                    <strong>Teléfono</strong>
+                                    <a href="tel:+50764439173">+507 6443-9173</a>
+                                </div>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <div>
+                                    <strong>Ubicación</strong>
+                                    <span>Bocas del Toro, Panamá</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Bar -->
+                <div class="footer-bottom">
+                    <p class="copyright">
+                        CyberShield
+                    </p>
+                    <div class="footer-links">
+                        <a href="https://www.incibe.es/politica-privacidad" target="_blank">Política de Privacidad</a>
+                        <a href="https://www.incibe.es/aviso-legal" target="_blank">Aviso Legal</a>
+                        <a href="https://www.incibe.es/politica-cookies" target="_blank">Política de Cookies</a>
+                    </div>
+                </div>
+
+                <!-- Security Badge -->
+                <div class="security-badge">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    Sitio web educativo sobre ciberseguridad
+                </div>
+            </div>
+        </div>
+        <div class="footer-border-bottom"></div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
